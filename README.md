@@ -115,3 +115,14 @@ Run this command from the directory containing the generated application. The ge
 **Rakshith**  
 Data Science & Machine Learning  
 [GitHub](https://github.com/)
+
+## Application Preview
+
+### Home Page
+![Application Home Page](assets/app_home.png)
+
+### Stock Risk Prediction
+![Risk Prediction](assets/risk_prediction.png)
+
+### Batch Analysis
+![Batch Analysis](assets/batch_analysis.png)
